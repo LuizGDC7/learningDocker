@@ -60,3 +60,44 @@ docker rm id # ou nome do container
              # Excluímos definitivamente um container
              # -f força a remoção de um container
 ```
+
+## Removendo containers de forma automática
+
+```bash
+docker run --rm nome_container # Após execução, o container é deletado
+```
+
+## Copiando arquivos do container
+
+É possível copiar arquivos de um container para uma pasta do computador, seja qual for seu interesse
+```bash
+docker cp nome_container:path_arquivo_no_container ./path_cola_do_arquivo_no_pc
+```
+
+## Informações de processamento
+
+### Docker top
+
+Mostra alguns dados do container
+
+```bash
+docker top nome_container
+```
+
+### Docker inspect
+
+Podemos obter alguns dados como id, data de criação, imagem e muito mais, são muitas informações mesmo
+
+```bash
+docker inspect nome_container
+```
+### Docker stats
+
+Com isso possuimos um panorama geral de consumo de recursos por parte dos containers na nossa máquina
+
+```bash
+docker stats
+```
+
+```bash
+```

@@ -1,16 +1,13 @@
-FROM python:3.10.12
+FROM node
 
-LABEL maintainer 'Luizão'
-
-RUN useradd www && \
-    mkdir /app && \
-    mkdir /log && \
-    chown www /log
-
-USER www
-VOLUME /log
 WORKDIR /app
-EXPOSE 8000
 
-ENTRYPOINT ["/usr/local/bin/python"]
-CMD ["run.py"]
+COPY package*.json .
+
+RUN npm install 
+
+COPY . .
+
+EXPOSE 3000
+
+CMD ["node", "app.js"]

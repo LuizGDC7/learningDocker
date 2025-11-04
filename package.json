@@ -1,0 +1,23 @@
+{
+  "name": "learningdocker",
+  "version": "1.0.0",
+  "description": "Sistema de Virtualização não tradicional. É uma engine de administração de containers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuizGDC7/learningDocker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LuizGDC7/learningDocker/issues"
+  },
+  "homepage": "https://github.com/LuizGDC7/learningDocker#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
