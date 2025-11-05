@@ -19,3 +19,40 @@ Uma mesma porta do PC não pode ouvir mais de uma porta de aplicação, mas uma 
 docker rmi nome_imagem  # ou id imagem
                         # remove a imagem
 ```
+
+## Enviando imagens ao Docker Hub
+
+Primeiro precisamos criar essa imagem no próprio DockerHub, e ela precisa ter nosso nome seguido do nome do projeto de forma perfeita, exemplo:
+
+luizgdc/projeto1
+
+Depois, precisamos estar logados no nosso terminal
+
+Por fim, executamos:
+
+```bash
+docker push usuario/nome_projeto
+```
+# Fluxo de trabalho com imagens:
+
+## Atualizando imagens no DockerHub
+
+Precisamos mudar a tag da imagem, então fazemos:
+
+docker build -t luizgdc/nome_projeto:versao .
+
+Por fim, executamos
+
+```bash
+docker push luizgdc/nome_projeto:versao
+```
+
+## Baixar imagens:
+
+```bash
+docker pull usuario/projeto:versao
+```
+
+```bash
+
+```
